@@ -1,5 +1,4 @@
-﻿// ============= Файл: UniversityMember.cs =============
-using System;
+﻿using System;
 
 namespace DormitoryLibrary
 {

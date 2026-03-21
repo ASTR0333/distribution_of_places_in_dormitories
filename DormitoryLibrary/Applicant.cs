@@ -1,4 +1,3 @@
-// ============= Файл: Applicant.cs =============
 using System;
 
 namespace DormitoryLibrary

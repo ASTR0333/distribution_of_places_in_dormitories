@@ -18,7 +18,7 @@ namespace CommunityDistribution
             }
         }
         
-        // ПР3, п.3: Метод для поиска фамилии с использованием Split и Compare
+        // ПР3, п.3: Метод для поиска фамилии с использованием Split и Compare 
         static bool FindSurnameInString(string input, string surname)
         {
             // Разделение строки на слова
